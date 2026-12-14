@@ -1,0 +1,487 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio Admin</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/admin.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+
+<div id="loginView" class="login-wrap">
+<form id="loginForm" class="login-card">
+
+<a class="brand" href="/">JOBIN <i>JOHN.</i></a>
+<p class="kicker">PORTFOLIO MANAGEMENT</p>
+<h1>Welcome back.</h1>
+
+<label>
+Username
+<input name="username" value="admin" required>
+</label>
+
+<label>
+Password
+<input name="password" type="password" required placeholder="Your admin password">
+</label>
+
+<button class="primary">Sign in →</button>
+<p id="loginError" class="error"></p>
+
+<a class="back" href="/">← View portfolio</a>
+
+</form>
+</div>
+
+
+<!-- DASHBOARD -->
+
+<div id="dashboard" hidden>
+
+<aside class="sidebar">
+
+<a class="brand" href="/">JOBIN <i>JOHN.</i></a>
+
+<p class="kicker">ADMIN STUDIO</p>
+
+<button class="tab active" data-tab="overview">Overview</button>
+<button class="tab" data-tab="profile">Profile & links</button>
+<button class="tab" data-tab="projects">Projects</button>
+<button class="tab" data-tab="photography">Photography</button>
+<button class="tab" data-tab="messages">Messages</button>
+<button class="tab" data-tab="security">Security</button>
+
+<div class="side-bottom">
+<a href="/" target="_blank">Open website ↗</a>
+<button id="logout">Log out</button>
+</div>
+
+</aside>
+
+
+<main class="main">
+
+<header class="topbar">
+<div>
+<p class="kicker">YOUR WORKSPACE</p>
+<h1 id="pageTitle">Overview</h1>
+</div>
+<span class="online">● SITE CONTENT</span>
+</header>
+
+
+<!-- OVERVIEW -->
+
+<section class="panel active" id="panel-overview">
+
+<div class="welcome">
+<p class="kicker">GOOD TO SEE YOU</p>
+<h2>Make your next update count.</h2>
+<p>Manage your public portfolio from one quiet, focused workspace.</p>
+<a class="primary inline" href="/" target="_blank">Preview website ↗</a>
+</div>
+
+<div class="panel-card theme-manager">
+  <div class="row-between"><div><h3>Website colour theme</h3><p class="sub">Choose a refined palette for your public portfolio.</p></div><span class="theme-note">LIVE STYLE</span></div>
+  <div class="theme-options">
+    <label class="theme-choice"><input type="radio" name="siteTheme" value="olive"><span class="swatches"><i style="background:#343d2e"></i><i style="background:#a3a887"></i><i style="background:#f5f3ea"></i></span><strong>Olive Atelier</strong><small>Earthy · timeless</small></label>
+    <label class="theme-choice"><input type="radio" name="siteTheme" value="midnight"><span class="swatches"><i style="background:#202b3c"></i><i style="background:#7892ad"></i><i style="background:#f1f3f6"></i></span><strong>Midnight Blue</strong><small>Quiet · modern</small></label>
+    <label class="theme-choice"><input type="radio" name="siteTheme" value="terracotta"><span class="swatches"><i style="background:#70483d"></i><i style="background:#c58d75"></i><i style="background:#f6eee8"></i></span><strong>Terracotta</strong><small>Warm · editorial</small></label>
+    <label class="theme-choice"><input type="radio" name="siteTheme" value="mono"><span class="swatches"><i style="background:#292929"></i><i style="background:#858585"></i><i style="background:#f4f4f1"></i></span><strong>Monochrome</strong><small>Minimal · sharp</small></label>
+    <label class="theme-choice"><input type="radio" name="siteTheme" value="burgundy"><span class="swatches"><i style="background:#512d3a"></i><i style="background:#a97883"></i><i style="background:#f5eef0"></i></span><strong>Burgundy</strong><small>Rich · elegant</small></label>
+    <label class="theme-choice"><input type="radio" name="siteTheme" value="forest"><span class="swatches"><i style="background:#263c35"></i><i style="background:#829b85"></i><i style="background:#eef2e9"></i></span><strong>Forest Sage</strong><small>Natural · premium</small></label>
+    <label class="theme-choice"><input type="radio" name="siteTheme" value="champagne"><span class="swatches"><i style="background:#665746"></i><i style="background:#c5a77d"></i><i style="background:#f7f0e4"></i></span><strong>Champagne</strong><small>Soft · luxurious</small></label>
+  </div><p id="themeStatus" class="status" aria-live="polite"></p>
+</div>
+
+<div class="stats">
+
+<article>
+<small>PROJECTS</small>
+<strong id="projectCount">0</strong>
+</article>
+
+<article>
+<small>MESSAGES</small>
+<strong id="messageCount">0</strong>
+</article>
+
+<article>
+<small>UNREAD</small>
+<strong id="unreadCount">0</strong>
+</article>
+
+</div>
+
+<div class="quick-actions">
+
+<button type="button" class="quick-action" data-goto="profile">
+<span>01 / PROFILE</span>
+<strong>Update your details</strong>
+<small>Edit your introduction, portrait and social links →</small>
+</button>
+
+<button type="button" class="quick-action" data-goto="projects">
+<span>02 / WORK</span>
+<strong>Manage projects</strong>
+<small>Add new work, images and project links →</small>
+</button>
+
+<button type="button" class="quick-action" data-goto="photography">
+<span>03 / PHOTOGRAPHY</span>
+<strong>Curate your gallery</strong>
+<small>Upload, caption and arrange your photographs →</small>
+</button>
+
+<button type="button" class="quick-action" data-goto="messages">
+<span>03 / INBOX</span>
+<strong>Check messages</strong>
+<small>Read and manage visitor enquiries →</small>
+</button>
+
+</div>
+
+
+<div class="overview-columns">
+
+<div class="panel-card">
+<div class="row-between">
+<div>
+<h3>Recent projects</h3>
+<p class="sub">Your latest portfolio entries</p>
+</div>
+<button class="text-button" type="button" data-goto="projects">Manage all →</button>
+</div>
+<div id="recentProjects" class="recent-list">
+<p class="empty">Loading projects…</p>
+</div>
+</div>
+
+
+<div class="panel-card">
+<div class="row-between">
+<div>
+<h3>Latest messages</h3>
+<p class="sub">Recent visitor enquiries</p>
+</div>
+<button class="text-button" type="button" data-goto="messages">Open inbox →</button>
+</div>
+<div id="recentMessages" class="recent-list">
+<p class="empty">Loading messages…</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROFILE -->
+
+<section class="panel" id="panel-profile">
+
+<div class="panel-card">
+
+<h2>Profile & links</h2>
+<p class="sub">These details appear across your public portfolio.</p>
+
+<form id="profileForm" class="form-grid">
+
+<label>Name
+<input name="name">
+</label>
+
+<label>Short role line
+<input name="eyebrow">
+</label>
+
+<label class="full">Hero headline
+<input name="headline">
+</label>
+
+<label class="full">Introduction
+<textarea name="intro" rows="3"></textarea>
+</label>
+
+<label class="full">About text
+<textarea name="about" rows="4"></textarea>
+</label>
+
+<label>Location
+<input name="location">
+</label>
+
+<label>Email
+<input name="email" type="email">
+</label>
+
+<label>Phone
+<input name="phone">
+</label>
+
+<label>College
+<input name="college">
+</label>
+
+<label class="full">Degree / course
+<input name="degree">
+</label>
+
+<label>GitHub URL
+<input name="github">
+</label>
+
+<label>LinkedIn URL
+<input name="linkedin">
+</label>
+
+<label>Instagram URL
+<input name="instagram">
+</label>
+
+<label>WhatsApp number (country code, no +)
+<input name="whatsapp">
+</label>
+
+
+<!-- PORTRAIT -->
+
+<label class="full">Portrait image URL
+<input name="portrait" id="portraitUrl" placeholder="/uploads/your-photo.jpg">
+</label>
+
+<div class="full upload-row">
+
+<input type="file" id="portraitFile" accept="image/*">
+
+<button type="button" class="secondary" id="uploadPortrait">
+Upload portrait
+</button>
+
+<span id="portraitUploadStatus"></span>
+
+</div>
+
+
+<label class="full">Skills (comma-separated)
+<textarea name="skills" rows="3"></textarea>
+</label>
+
+
+<div class="full">
+
+<button class="primary">Save profile</button>
+<span class="status" id="profileStatus"></span>
+
+</div>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section class="panel" id="panel-projects">
+
+<div class="panel-card">
+
+<div class="row-between">
+
+<div>
+<h2>Projects</h2>
+<p class="sub">Add work worth showing.</p>
+</div>
+
+<button class="primary" id="newProject">+ Add project</button>
+
+</div>
+
+<div id="projectList" class="project-list"></div>
+
+</div>
+
+
+<div class="panel-card" id="projectEditor" hidden>
+
+<h2 id="projectEditorTitle">New project</h2>
+
+<form id="projectForm" class="form-grid">
+
+<input type="hidden" name="id">
+
+<label>Project title
+<input name="title" required>
+</label>
+
+<label>Category
+<input name="category" placeholder="Development, Design...">
+</label>
+
+<label class="full">Description
+<textarea name="description" rows="3"></textarea>
+</label>
+
+<label class="full">Technologies
+<input name="tech" placeholder="Java, React, Node.js">
+</label>
+
+<label>Live URL
+<input name="live_url">
+</label>
+
+<label>GitHub URL
+<input name="github_url">
+</label>
+
+<label class="full">Image URL
+<input name="image" id="projectImageUrl" placeholder="/uploads/project.jpg">
+</label>
+
+<div class="full upload-row">
+
+<input type="file" id="projectImageFile" accept="image/*">
+
+<button type="button" class="secondary" id="uploadProjectImage">
+Upload image
+</button>
+
+<span id="projectUploadStatus"></span>
+
+</div>
+
+<label>Display order
+<input name="sort_order" type="number" value="0">
+</label>
+
+<label class="check">
+<input name="featured" type="checkbox">
+Featured project
+</label>
+
+<div class="full">
+
+<button class="primary">Save project</button>
+
+<button type="button" class="secondary" id="cancelProject">Cancel</button>
+
+<span class="status" id="projectStatus"></span>
+
+</div>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- PHOTOGRAPHY -->
+
+<section class="panel" id="panel-photography">
+  <div class="panel-card">
+    <div class="row-between">
+      <div>
+        <h2>Photography gallery</h2>
+        <p class="sub">Upload photographs and curate the public gallery on your portfolio.</p>
+      </div>
+      <button class="primary" type="button" id="newPhoto">+ Add photograph</button>
+    </div>
+    <div id="photoList" class="project-list"></div>
+  </div>
+
+  <div class="panel-card" id="photoEditor" hidden>
+    <h2 id="photoEditorTitle">Add photograph</h2>
+    <form id="photoForm" class="form-grid">
+      <input type="hidden" name="id">
+      <label>Photo title
+        <input name="title" required placeholder="A quiet afternoon">
+      </label>
+      <label>Display order
+        <input name="sort_order" type="number" value="0">
+      </label>
+      <label class="full">Short description / location
+        <input name="description" placeholder="Landscape · Kozhikode">
+      </label>
+      <label class="full">Image URL
+        <input name="image" id="photoImageUrl" required placeholder="/uploads/photograph.jpg">
+      </label>
+      <div class="full upload-row">
+        <input type="file" id="photoImageFile" accept="image/jpeg,image/png,image/webp,image/gif">
+        <button type="button" class="secondary" id="uploadPhotoImage">Upload photograph</button>
+        <span id="photoUploadStatus"></span>
+      </div>
+      <div class="full">
+        <button class="primary" type="submit">Save photograph</button>
+        <button type="button" class="secondary" id="cancelPhoto">Cancel</button>
+        <span class="status" id="photoStatus"></span>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+<!-- MESSAGES -->
+
+<section class="panel" id="panel-messages">
+
+<div class="panel-card">
+
+<h2>Inbox</h2>
+<p class="sub">Messages sent through your public contact form.</p>
+
+<div id="messageList"></div>
+
+</div>
+
+</section>
+
+
+<!-- SECURITY -->
+
+<section class="panel" id="panel-security">
+
+<div class="panel-card narrow">
+
+<h2>Change password</h2>
+
+<p class="sub">Use a strong password of at least 10 characters.</p>
+
+<form id="passwordForm" class="stack">
+
+<label>Current password
+<input name="current" type="password" required>
+</label>
+
+<label>New password
+<input name="next" type="password" minlength="10" required>
+</label>
+
+<button class="primary">Update password</button>
+
+<p id="passwordStatus" class="status"></p>
+
+</form>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+
+<script src="/admin.js"></script>
+
+</body>
+</html>

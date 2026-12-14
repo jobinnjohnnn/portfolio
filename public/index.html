@@ -1,0 +1,453 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="Jobin John — developer, video editor and visual creator.">
+
+    <title>Jobin John — Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <a class="brand" href="#home">JOBIN <i>JOHN.</i></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        ☰
+    </button>
+
+    <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#creative">Creative</a>
+        <a href="#education">Education</a>
+        <a href="#photography">Photography</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="header-cta animated-cta" href="#contact">
+        Let's talk <span>↗</span>
+    </a>
+
+</header>
+
+
+<main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero section" id="home">
+
+        <div class="hero-copy">
+
+            <p class="eyebrow" id="heroEyebrow">
+                DEVELOPER · VIDEO EDITOR · VISUAL CREATOR
+            </p>
+
+            <p class="intro-line">Hello, I'm</p>
+
+            <h1 id="heroName">
+                Jobin <em>John.</em>
+            </h1>
+
+            <h2 id="heroHeadline">
+                Building digital experiences with a creative point of view.
+            </h2>
+
+            <p class="muted hero-intro" id="heroIntro">
+                I'm a Computer Science student who enjoys turning ideas into useful digital products and visual stories.
+            </p>
+
+            <div class="actions">
+
+                <a class="button button-dark" href="#projects">
+                    Explore my work <span>↗</span>
+                </a>
+
+                <a class="text-link" href="#contact">
+                    Get in touch
+                </a>
+
+            </div>
+
+            <div class="hero-meta">
+
+                <span id="heroLocation">
+                    Kozhikode, Kerala
+                </span>
+
+                <span>
+                    AVAILABLE FOR CREATIVE COLLABORATIONS
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-art">
+
+            <div class="art-frame">
+
+                <img id="portrait"
+                     src=""
+                     alt="Portrait of Jobin John"
+                     hidden>
+
+                <div class="portrait-placeholder" id="portraitPlaceholder">
+                    <span>JJ</span>
+                    <small>DEVELOPER<br>& CREATIVE</small>
+                </div>
+
+            </div>
+
+            <div class="art-note">
+                Curiosity<br>in motion <span>✳</span>
+            </div>
+
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TICKER -->
+
+    <div class="ticker">
+
+        <span>CODE WITH PURPOSE</span>
+        <b>✳</b>
+
+        <span>CREATE WITH INTENTION</span>
+        <b>✳</b>
+
+        <span>STAY CURIOUS</span>
+        <b>✳</b>
+
+        <span>CODE WITH PURPOSE</span>
+
+    </div>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="section about-section" id="about">
+
+        <div class="section-kicker">
+            01 / A LITTLE ABOUT ME
+        </div>
+
+        <div class="section-grid">
+
+            <h2 class="section-title">
+                A curious mind,<br>
+                <em>many ways to create.</em>
+            </h2>
+
+            <div>
+
+                <p class="large-copy" id="aboutText">
+                    I’m a CSE student, developer, video editor and visual creator. I enjoy exploring technology, building practical projects, and creating thoughtful visual experiences.
+                </p>
+
+                <p class="muted" id="aboutExtra">
+                    I believe good work lives where clarity, curiosity and craft meet.
+                </p>
+
+                <a class="under-link" href="#contact">
+                    More about working together ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+
+    <section class="section skills-section" id="skills">
+
+        <div class="section-kicker">
+            02 / MY TOOLKIT
+        </div>
+
+        <div class="section-heading">
+
+            <h2 class="section-title">
+                Skills & <em>interests.</em>
+            </h2>
+
+            <p class="muted">
+                A mix of technical foundations and creative tools.
+            </p>
+
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+
+    <section class="section projects-section" id="projects">
+
+        <div class="section-kicker">
+            03 / SELECTED WORK
+        </div>
+
+        <div class="section-heading">
+
+            <h2 class="section-title">
+                Things I've <em>built.</em>
+            </h2>
+
+            <p class="muted">
+                A selection of experiments, ideas and digital products.
+            </p>
+
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+
+            <div class="empty-state">
+                Projects will appear here soon.
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CREATIVE SECTION -->
+
+    <section class="section creative-section" id="creative">
+
+        <div class="section-kicker">
+            04 / BEYOND THE SCREEN
+        </div>
+
+        <div class="section-grid">
+
+            <h2 class="section-title">
+                Frames, stories<br>
+                & <em>perspective.</em>
+            </h2>
+
+            <div>
+
+                <p class="large-copy">
+                    I also explore the world through a camera — capturing moments, shaping stories and finding interesting perspectives through video and photography.
+                </p>
+
+                <div class="creative-tags">
+
+                    <span>VIDEO EDITING</span>
+                    <span>PHOTOGRAPHY</span>
+                    <span>VISUAL STORYTELLING</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="creative-banner">
+
+            <span>OBSERVE.</span>
+            <span>CREATE.</span>
+            <span>REPEAT.</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+
+    <section class="section education-section" id="education">
+
+        <div class="section-kicker">
+            05 / THE LEARNING CURVE
+        </div>
+
+        <h2 class="section-title">
+            Education & <em>journey.</em>
+        </h2>
+
+        <div class="education-card">
+
+            <div class="edu-mark">01</div>
+
+            <div>
+
+                <p class="eyebrow">
+                    CURRENTLY LEARNING
+                </p>
+
+                <h3 id="college">
+                    College of Engineering Thalassery · KTU
+                </h3>
+
+                <p id="degree">
+                    B.Tech Computer Science and Engineering
+                </p>
+
+            </div>
+
+            <span class="edu-date">
+                B.TECH
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTOGRAPHY GALLERY -->
+
+    <section class="section photography-section" id="photography">
+        <div class="section-kicker">06 / THROUGH MY LENS</div>
+
+        <div class="section-heading">
+            <h2 class="section-title">A study in <em>moments.</em></h2>
+            <p class="muted">A collection of photographs, perspectives and stories captured along the way.</p>
+        </div>
+
+        <div class="photography-intro">
+            <p>Light, details and fleeting moments — a visual journal of the things that catch my eye.</p>
+            <span>PHOTOGRAPHY · VISUAL STORIES · PERSONAL ARCHIVE</span>
+        </div>
+
+        <div class="photography-grid" id="photographyGrid" aria-live="polite">
+            <div class="gallery-empty">
+                <span class="gallery-empty-mark">✳</span>
+                <p>New frames are being prepared.</p>
+                <small>Photographs will appear here soon.</small>
+            </div>
+        </div>
+    </section>
+
+    <div class="photo-lightbox" id="photoLightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close image">×</button>
+        <button class="lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous image">‹</button>
+        <figure>
+            <img id="lightboxImage" src="" alt="">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+        <button class="lightbox-next" id="lightboxNext" type="button" aria-label="Next image">›</button>
+    </div>
+
+    <!-- CONTACT SECTION -->
+
+    <section class="section contact-section contact-modal" id="contact" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+        <div class="contact-modal-card">
+          <button class="contact-close" id="contactClose" type="button" aria-label="Close contact form">×</button>
+
+        <div class="section-kicker">
+            07 / HAVE AN IDEA?
+        </div>
+
+        <div class="contact-layout">
+
+            <div>
+
+                <h2 class="section-title" id="contactModalTitle">
+                    Let's make<br>
+                    something <em>matter.</em>
+                </h2>
+
+                <p class="muted">
+                    Have a project, an opportunity or just want to say hello? Send me a message.
+                </p>
+
+                <a class="contact-email"
+                   id="emailLink"
+                   href="mailto:jobinjohn@gmail.com">
+                    jobinjohn@gmail.com ↗
+                </a>
+
+            </div>
+
+
+            <form id="contactForm" class="contact-form">
+
+                <label>
+                    Your name
+                    <input name="name"
+                           required
+                           placeholder="Name">
+                </label>
+
+                <label>
+                    Email address
+                    <input name="email"
+                           type="email"
+                           required
+                           placeholder="you@example.com">
+                </label>
+
+                <label>
+                    Your message
+                    <textarea name="message"
+                              rows="4"
+                              required
+                              placeholder="Tell me a little about it..."></textarea>
+                </label>
+
+                <button class="button button-dark" type="submit">
+                    Send message ↗
+                </button>
+
+                <p id="formStatus"
+                   class="form-status"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </div>
+        </div>
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <a class="brand" href="#home">
+        JOBIN <i>JOHN.</i>
+    </a>
+
+    <span>
+        Designed with curiosity · <span id="year"></span>
+    </span>
+
+    <div class="socials" id="socials"></div>
+
+</footer>
+
+
+<script src="/app.js"></script>
+
+</body>
+</html>
